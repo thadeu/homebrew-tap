@@ -2,26 +2,26 @@
 class Rb2c < Formula
   desc "One file from a Ruby script or app, with its calculations in C"
   homepage "https://github.com/thadeu/rb2c"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/thadeu/rb2c/releases/download/v0.1.0/rb2c-v0.1.0-darwin-arm64.tar.gz"
-      sha256 "83e80b5c815eb800c25649a4f13532c45b24b6d2ed39e885ebb19c4ae0e10840"
+      url "https://github.com/thadeu/rb2c/releases/download/v0.1.1/rb2c-v0.1.1-darwin-arm64.tar.gz"
+      sha256 "56548d6a6fccb086da128a328b63c6444b305be3fbd04794d69be37bcef23602"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/thadeu/rb2c/releases/download/v0.1.0/rb2c-v0.1.0-linux-arm64.tar.gz"
-      sha256 "009aa7fd6b95fd8f2619d3d105293714e5ea4f18b1b5214b6e86f409336dc70b"
+      url "https://github.com/thadeu/rb2c/releases/download/v0.1.1/rb2c-v0.1.1-linux-arm64.tar.gz"
+      sha256 "689f6f68d51e1806e33eedd166cb2f8718da23a06c029a303063b6a08fdd552e"
     end
     on_intel do
-      url "https://github.com/thadeu/rb2c/releases/download/v0.1.0/rb2c-v0.1.0-linux-amd64.tar.gz"
-      sha256 "707b0bbdbc0a9fe62693d71d62222f75f7232b8f7a41ec16ac2a7575b3f08f64"
+      url "https://github.com/thadeu/rb2c/releases/download/v0.1.1/rb2c-v0.1.1-linux-amd64.tar.gz"
+      sha256 "e2acf6a266ab567079bae01bf82f3f0138a0341e3f4cc736f0a687b35e21c721"
     end
   end
 
